@@ -1,0 +1,209 @@
+/* Global styles */
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+
+/* Print */
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+}
+
+
+/* Generic image/avatar style */
+
+img {
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.6);
+}
+
+
+/* Sections */
+
+#about,
+#skills,
+#blog {
+    background: linear-gradient(to bottom, #f8f7f3, #d1cdc6, #0b0b0f);
+    color: #0b0b0f;
+    padding: 80px 0;
+}
+
+#about h2,
+#skills h2,
+#blog h2 {
+    color: #0b0b0f;
+}
+
+#about p,
+#about ul.quick-facts li,
+#skills .skill-card,
+#blog .blog-card .card-body h5,
+#blog .blog-card .card-body p {
+    color: #0b0b0f;
+}
+
+#about ul.quick-facts {
+    list-style: none;
+    padding-left: 0;
+}
+
+#about ul.quick-facts li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+#about ul.quick-facts li::before {
+    content: "•";
+    color: #8e44ad;
+    position: absolute;
+    left: 0;
+}
+
+
+/* Cards */
+
+.skill-card,
+.blog-card {
+    background: rgba(255, 255, 255, 0.2);
+    color: #0b0b0f;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+    padding: 20px;
+}
+
+.skill-card:hover,
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.4);
+}
+
+.skill-card i,
+.blog-card i {
+    color: #8e44ad;
+    margin-bottom: 10px;
+}
+
+
+/* Blog buttons */
+
+.blog-card .btn-outline-dark {
+    border-color: #0b0b0f;
+    color: #0b0b0f;
+}
+
+.blog-card .btn-outline-dark:hover {
+    background-color: #0b0b0f;
+    color: #ffffff;
+}
+
+.blog-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 2px solid rgba(138, 43, 226, 0.3);
+}
+
+
+/* Form controls */
+
+.form-control {
+    background: rgba(155, 153, 153, 0.05);
+    border: none;
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #bbb;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: #8e44ad;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #d39be0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    form.w-50 {
+        width: 90% !important;
+    }
+    .footer-right {
+        text-align: center;
+        margin-top: 1rem;
+    }
+}
+
+
+/* Wave Border Animation */
+
+@keyframes waveBorder {
+    0% {
+        border-image-source: linear-gradient(90deg, #6366f1 0%, #a855f7 25%, #ec4899 50%, #a855f7 75%, #6366f1 100%);
+        border-image-slice: 1;
+    }
+    50% {
+        border-image-source: linear-gradient(90deg, #ec4899 0%, #6366f1 25%, #a855f7 50%, #6366f1 75%, #ec4899 100%);
+        border-image-slice: 1;
+    }
+    100% {
+        border-image-source: linear-gradient(90deg, #6366f1 0%, #a855f7 25%, #ec4899 50%, #a855f7 75%, #6366f1 100%);
+        border-image-slice: 1;
+    }
+}
+
+.wave-border {
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #0f172a, #1e293b) border-box;
+    animation: waveBorder 3s ease-in-out infinite;
+}
+
+
+/* Gradient shift keyframes */
+
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
